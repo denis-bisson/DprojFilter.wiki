@@ -10,9 +10,10 @@ This information of Product Version are stored in our .dproj project in a line l
 
 
 It will be the case in all our project of the same suite. Let us suppose we are at version 10.46 and we want to move the version number to 10.47, we may script in a batch file the following using DprojFilter:
+![Sample of a command](sample1.png)
 
+So we see we have invoke the application DprojFilter.exe providing options, the ones beginning with double hyphens, and with the parameter.
+The parameter at the end represent the file we want to modify which are all the .dproj's file present in the working directory. The options in this example work in pair. We have specified with --RegExReplaceFrom the text we are searching for and --RegExReplaceTo represent the test to be used to replace the previous one.
 
-
-d
 
 
