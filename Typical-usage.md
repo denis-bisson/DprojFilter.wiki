@@ -18,6 +18,7 @@ We have
 * files to apply the modification
 
 The output of this command will be the following.
+![Image showing a sample of output](sampleoutput.png)
 
 
 
