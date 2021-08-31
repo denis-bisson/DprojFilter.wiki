@@ -10,14 +10,14 @@ This information of Product Version are stored in our .dproj project:
 Certainly we could use Notepad++ to open all our .dproj to do a Search-and-Replace to change that through all the files. But we will need to remember what to change each time. Also, we might want to change other fields. Being able to script this task for next time is useful.
 
 For the example here, let us suppose we are at version 10.47 and we want to move the version number to 10.48, we may script in a batch file the following using DprojFilter:
-
+![Image showing an example of command with parameters](samplecommand.png)
 
 We have
 * --RegExReplaceFrom the text we are searching for
 * --RegExReplaceTo represent the test to be used to replace the previous one
 * files to apply the modification
 
-d
+
 
 
 
