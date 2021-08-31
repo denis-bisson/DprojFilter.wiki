@@ -17,6 +17,7 @@ We have
 * --RegExReplaceTo represent the test to be used to replace the previous one
 * files to apply the modification
 
+The output of this command will be the following.
 
 
 
