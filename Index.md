@@ -1,5 +1,5 @@
 DprojFilter
 
-* [Home](1.-Home)
-* [History](2.-History)
-* [Typical usage](3.-Typical-usage)
+* [1. Home](1.-Home)
+* [2. History](2.-History)
+* [3. Typical usage](3.-Typical-usage)
