@@ -2,4 +2,4 @@ DprojFilter
 
 * [Home](Home)
 * [History](History)
-* [Typical Usage](Typical Usage)
+*[Typical usage](Typical usage)
