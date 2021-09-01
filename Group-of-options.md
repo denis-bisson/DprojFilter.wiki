@@ -1,4 +1,6 @@
-The following examples show a situation where we are running DprojFilter multiple time to accomplish successive text substitutions.  
+The following example shows a situation where we are running DprojFilter multiple time to accomplish successive text substitutions.  
+There are two images to see better the lines in this batch script file.
+
 
 
 
