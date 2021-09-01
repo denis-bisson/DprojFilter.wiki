@@ -3,3 +3,6 @@ DprojFilter
 * [1. Home](1.-Home)
 * [2. History](2.-History)
 * [3. Typical usage](3.-Typical-usage)
+* [4. More complex usage](4.-More-complex-usage)
+
+
