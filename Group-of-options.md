@@ -27,7 +27,4 @@ We may also include --GroupOptions inside a file passed to --GroupOptions.
 This will look like this:  
 ![Image showing GroupOptions inside GroupOptions](groupoptionsinsidegroupoptions.png)  
 
-Finally, if an error is detected deep in a series of nested --GroupOptions, DprojFilter will try to show us all the steps it went through prior to come to the error.  
-Here is an example of this:  
-![Image showing error with GroupOptions](groupoptionsnestederror.png)  
 
