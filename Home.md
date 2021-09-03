@@ -13,5 +13,8 @@ Features:
 * Unicode support
 * Backups the original files
 * Regular expression support
+* Can parse nesting options and files list
+* Error reporting
+* Test mode
 
 [Next](2.-History)
