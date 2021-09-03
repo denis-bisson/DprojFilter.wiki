@@ -16,5 +16,3 @@ Features:
 * Can parse nesting options and files list
 * Error reporting
 * Test mode
-
-[Next](2.-History)
